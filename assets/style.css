@@ -898,3 +898,14 @@ a { color: inherit; }
 .adult-card .lab-cover-sketch { width: 100%; }
 .adult-card .lab-titles { margin: 0; }
 @media (max-width: 640px) { .adult-soon-head { margin: 36px 0 14px; } .adult-soon-head h3 { font-size: 1.2rem; } }
+/* ---------- WhatsApp-Kanal: Leiste ganz oben + Icon bei den sozialen Netzwerken ---------- */
+.wa-bar { position: relative; z-index: 42; background: #e6f9ea; border-bottom: 1px solid #c4ecce; color: var(--ink); font-size: .95rem; text-align: center; padding: 7px 16px; }
+.wa-bar a { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 8px; color: var(--ink); text-decoration: none; font-weight: 600; }
+.wa-bar a:hover .wa-go, .wa-bar a:focus-visible .wa-go { text-decoration: underline; }
+.wa-bar b { color: #0b7a3e; }
+.wa-ico { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: #25d366; color: #fff; flex: none; }
+.wa-go { color: #0b7a3e; font-weight: 700; white-space: nowrap; }
+.site-nav .social-nav a.soc.soc-wa, .social-footer a.soc.soc-wa, a.soc.soc-wa:hover { background: #25d366 !important; }
+@media (max-width: 1150px) { .wa-bar .wa-lang { display: none; } }
+@media (max-width: 700px) { .wa-bar { font-size: .86rem; padding: 6px 12px; } }
+@media print { .wa-bar { display: none !important; } }
