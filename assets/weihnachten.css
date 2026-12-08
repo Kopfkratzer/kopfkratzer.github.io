@@ -51,8 +51,9 @@ html:not(.xmas-muffel) .xmas-muffel-nur { display: none !important; }
 .xmas-trees { position: absolute; left: 0; right: 0; bottom: -1px; height: 86px; pointer-events: none; z-index: 0; }
 .xmas-trees svg { display: block; width: 100%; height: 100%; }
 .xmas .hero-grid { z-index: 1; }
-.xmas .phero { position: relative; overflow: hidden; padding-bottom: 100px; }
-.xmas .phero > .wrap { position: relative; z-index: 1; }
+/* Unterseiten: eigener Platz für Bäumchen/Muffel unter dem Inhalt, damit nie etwas über Text oder Knöpfen liegt */
+.xmas .phero, .xmas .bhero { position: relative; overflow: hidden; padding-bottom: 110px; }
+.xmas .phero > .wrap, .xmas .bhero > .wrap { position: relative; z-index: 1; }
 
 /* Leiser Schneefall im Startbereich */
 .xmas-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
@@ -71,7 +72,7 @@ html:not(.xmas-muffel) .xmas-muffel-nur { display: none !important; }
   .xmas-star.xmas-star-gross { display: none; }
   .xmas-trees { height: 58px; }
   .xmas .hero-grid { padding-bottom: 96px; }
-  .xmas .phero { padding-bottom: 74px; }
+  .xmas .phero, .xmas .bhero { padding-bottom: 92px; }
   .xmas-bar-in { justify-content: flex-start; padding: 0 44px 0 0; text-align: left; }
   .xmas-toggle { padding: 2px 4px; }
   .xmas-muffel .xmas-toggle { padding: 2px 8px; }

@@ -130,8 +130,8 @@
       });
       hero.appendChild(reihe);
 
-      // Drei Sternchen auf freien Flächen
-      [['47%', '9%', 26, '0s'], ['93%', '7%', 20, '-1.1s'], ['66%', '80%', 18, '-2.2s']].forEach(function (st, nr) {
+      // Drei Sternchen auf freien Flächen – nur auf der Startseite, auf Unterseiten landen sie sonst im Text
+      if (hero.classList.contains('hero')) [['47%', '9%', 26, '0s'], ['93%', '7%', 20, '-1.1s'], ['66%', '80%', 18, '-2.2s']].forEach(function (st, nr) {
         var s = document.createElementNS(NS, 'svg');
         s.setAttribute('viewBox', '0 0 24 24');
         // Auf dem Handy liegen dort Cover und Text – nur das rechte Sternchen oben bleibt
