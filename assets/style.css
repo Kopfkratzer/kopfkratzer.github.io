@@ -925,3 +925,7 @@ a { color: inherit; }
   .lab-fan .fan-ghost { border-width: 2px; padding-right: 9%; }
   .lab-fan .fan-ghost b { font-size: 1.3rem; }
 }
+
+/* Kinderreihe (neue Cover mit großem Titel oben, 10.12.2026): Schild unten links über das dunkle Band */
+.book-cover:has(img[src*="band-"]) .badge,
+.book-cover:has(img[src*="sonderband-"]) .badge { top: auto; bottom: calc(8.6% + 6px); }
