@@ -5,7 +5,7 @@
 .xmas-bar b{color:#ffd23f}
 html:not(.xmas-muffel) .xmas-muffel-nur{display:none!important}
 .xmas-muffel .xmas-deko-nur{display:none!important}
-.xmas-bar-in{position:relative;display:flex;justify-content:center;align-items:center;gap:6px 14px;min-height:26px;padding:0 190px}
+.xmas-bar-in{position:relative;display:flex;justify-content:center;align-items:center;gap:6px 14px;min-height:26px;padding:0}
 .xmas-toggle{position:absolute;right:0;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;padding:2px 12px 2px 4px;border-radius:99px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .xmas-toggle:hover,.xmas-toggle:focus-visible{background:rgba(255,255,255,.25)}
 .xmas-toggle>span{display:inline-flex;align-items:center;gap:6px}
@@ -33,7 +33,7 @@ html:not(.xmas-muffel) .xmas-muffel-nur{display:none!important}
 @media (max-width:734px){
   .xmas-bar{font-size:12px;padding:6px 10px}
   .xmas-bar .xmas-lang,.xmas-bar .xmas-pfeil{display:none}
-  .xmas-bar-in{justify-content:flex-start;padding:0 44px 0 0;text-align:left}
+  .xmas-bar-in{padding:0}
   .xmas-toggle{padding:2px 4px}.xmas-muffel .xmas-toggle{padding:2px 8px}
   .xmas-toggle-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
