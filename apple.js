@@ -205,3 +205,39 @@
     });
   })(form);
 })();
+
+/* Max & Lumi: eigener YouTube-Kinderkanal (20.12.2026) – Leiste oben + YouTube-Links umstellen */
+(function () {
+  "use strict";
+  var K = "https://www.youtube.com/@maxundlumi", A = "https://www.youtube.com/@Kopfkratzer-l7b";
+  function neuerLink(href, text) {
+    var a = document.createElement("a");
+    a.href = href; a.target = "_blank"; a.rel = "noopener"; a.textContent = text;
+    return a;
+  }
+  function los() {
+    if (!document.querySelector(".mlbar")) {
+      var bar = neuerLink(K, "");
+      bar.className = "wabar mlbar"; bar.style.background = "#c4001f";
+      bar.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg>' +
+        '<span><b>Neu:</b> Max &amp; Lumi haben jetzt einen eigenen YouTube-Kanal<span class="wa-lang"> – alle Buchvideos und Kinder-Shorts</span></span><span class="wa-go">Zum Kanal ›</span>';
+      var wa = document.querySelector(".wabar");
+      if (wa) wa.parentNode.insertBefore(bar, wa); else document.body.insertBefore(bar, document.body.firstChild);
+    }
+    document.querySelectorAll('a[href="' + A + '"]').forEach(function (l) {
+      var t = l.textContent.trim(), box = l.closest(".b-yt");
+      if (t === "Videos") { l.href = K; }
+      else if (t === "YouTube") {
+        l.href = K; l.textContent = "YouTube Max & Lumi";
+        l.parentNode.insertBefore(neuerLink(A, "YouTube Wissenschaft"), l.nextSibling);
+      } else if (box) {
+        l.href = K; l.textContent = "Zum Kanal Max & Lumi";
+        var h = box.querySelector("h3"), p = box.querySelector("p"), w = box.querySelector(".when");
+        if (h) h.textContent = "Max & Lumi haben jetzt ihren eigenen Kanal.";
+        if (p) p.textContent = "Alle Buchvideos und jeden Tag um 19 Uhr ein neuer Kinder-Short.";
+        if (w) w.textContent = "19:00";
+      }
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", los); else los();
+})();
