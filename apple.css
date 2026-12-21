@@ -534,3 +534,26 @@ section{padding:64px 0}
 .lab-3.lab-4{grid-template-columns:repeat(4,1fr);max-width:1180px}
 @media (max-width:1060px){.lab-3.lab-4{grid-template-columns:repeat(2,1fr);max-width:640px}}
 @media (max-width:734px){.lab-3.lab-4{grid-template-columns:1fr;max-width:420px}}
+/* Kinderkanal Max & Lumi: großer Bereich auf der Startseite, höhere Leiste auf den Unterseiten (21.12.2026) */
+.mlkanal{padding:0;background:radial-gradient(circle at 28% 45%,#ffee3d 0%,#ffd21f 45%,#ffab00 100%);overflow:hidden}
+.mlk{display:flex;align-items:flex-end;justify-content:center;gap:48px;max-width:1120px;margin:0 auto;padding:26px 22px 0;color:#16224a}
+.mlk:hover{text-decoration:none}
+.mlk img{width:min(400px,40%);height:auto;flex:none;display:block}
+.mlk-t{display:flex;flex-direction:column;align-items:flex-start;align-self:center;gap:16px;padding-bottom:26px;max-width:560px}
+.mlk-neu{background:#16224a;color:#fff;font-size:16px;font-weight:700;padding:6px 16px;border-radius:980px}
+.mlk-h{font-size:clamp(32px,4.4vw,52px);line-height:1.08;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+.mlk-p{font-size:clamp(18px,1.9vw,22px);line-height:1.35;font-weight:500}
+.mlk-b{display:inline-flex;align-items:center;gap:10px;background:#c4001f;color:#fff;font-size:21px;font-weight:700;padding:15px 30px;border-radius:980px;box-shadow:0 6px 18px rgba(120,40,0,.28);transition:background .2s,transform .2s}
+.mlk:hover .mlk-b{background:#a30019;transform:scale(1.03)}
+body:has(.mlkanal) .mlbar{display:none}
+.mlbar{font-size:18px;padding:15px 16px}
+.mlbar svg{width:26px;height:26px}
+.mlbar .wa-go{background:#fff;color:#c4001f;border-radius:980px;padding:5px 14px}
+@media (max-width:734px){
+  .mlk{flex-direction:column-reverse;align-items:center;gap:4px;padding:24px 20px 0;text-align:center}
+  .mlk-t{align-items:center;gap:12px;padding-bottom:0}
+  .mlk img{width:min(270px,70%)}
+  .mlk-h{font-size:31px}
+  .mlbar{font-size:15px;padding:12px 14px}
+}
+@media (prefers-reduced-motion:reduce){.mlk-b{transition:none}.mlk:hover .mlk-b{transform:none}}
