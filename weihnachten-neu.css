@@ -38,3 +38,8 @@ html:not(.xmas-muffel) .xmas-muffel-nur{display:none!important}
   .xmas-toggle-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
 @media print{.xmas-bar,.xmas-lights,.xmas-kante,.xmas-snow,.xmas-hat{display:none!important}}
+
+/* ===== LOGO (ganzjährig, NICHT mit der Weihnachtsdeko entfernen) =====
+   Schimpansen-Logo statt Fragezeichen, seit 27.12.2026. Ersetzt das SVG im Menü auf allen Seiten. */
+.logo>svg:not(.xmas-hat){width:32px;height:32px;flex:none;border-radius:50%;background:url(img/logo-schimpanse.jpg) center/cover no-repeat}
+.logo>svg:not(.xmas-hat)>*{display:none}
